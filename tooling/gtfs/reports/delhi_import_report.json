@@ -1,0 +1,14 @@
+{
+  "agenciesImported": 2,
+  "routesImported": 2574,
+  "stopsImported": 6862,
+  "calendarImported": 1,
+  "calendarDatesImported": 0,
+  "tripsImported": 80357,
+  "stopTimesImported": 2737136,
+  "shapesImported": 965607,
+  "invalidRows": 0,
+  "duplicateRows": 0,
+  "foreignKeyErrors": 0,
+  "warnings": []
+}
